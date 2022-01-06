@@ -1,4 +1,3 @@
-# Welcome to the MCI-Server wiki!
 ![MCI](https://i.imgur.com/CvFgoaI.png?width=1015&height=538)
 ## How to get started?
 
