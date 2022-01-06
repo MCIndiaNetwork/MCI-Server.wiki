@@ -7,8 +7,10 @@
 ## How to Start in OneBlock?
 * After you connect to the OneBlock server, do /ob to get to your own OneBlock island , once you are there you will yourself standing on a block and nothing else around, now just mine the OneBlock, dont worry you wont fall off the oneblock while mining it, now expand the island by playing blocks you get from OneBlock around the OneBlock, Remember there is a scarcity of items here, so use knowingly.
 
-there is just one Helpful command in OneBlock that gives list of all other commands
+There is just one Helpful command in OneBlock that gives list of all other commands
 **/ob help**
+To know the commands for adding anyone else to your oneblock team, just type 
+**/ob team help**
 
 ## Ranks
 *  Just like survival, OneBlock too has some ranks with their own benefits-
@@ -19,7 +21,7 @@ there is just one Helpful command in OneBlock that gives list of all other comma
 5. **Sentinel**
 
 ## mcMMO 
-* This is a plugin that adds some special abilities for player when grinded for it
+* This is a plugin that adds some special abilities for player when grinded for it. It adds a RPG experience in OneBlock.
 
 * More information about mcMMO is in their [Website](https://mcmmo.org/wiki/Main_Page)
 but still for the information: 
