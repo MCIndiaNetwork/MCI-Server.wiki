@@ -10,9 +10,9 @@ Once you get in server, you need to do /register <password> <password>, well if 
 
 ## How to play?
 so right now there are **3 Gamemodes** available to play 
-1. [Survival](https://github.com/Adityakhalkar/MCI-Server/wiki/Survival) ( with a sweet sprinkle of [Slimefun](https://github.com/Slimefun/Slimefun4) )
-2. [OneBlock](https://github.com/Adityakhalkar/MCI-Server/wiki/OneBlock)
-3. [Minigames](https://github.com/Adityakhalkar/MCI-Server/wiki/Minigames) consisting various games like
+1. [Survival](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival) ( with a sweet sprinkle of [Slimefun](https://github.com/Slimefun/Slimefun4) )
+2. [OneBlock](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock)
+3. [Minigames](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Minigames) consisting various games like
 
              1. Quake
              2. TNT Tag
@@ -32,8 +32,8 @@ so right now there are **3 Gamemodes** available to play
 ![Server list](https://i.imgur.com/Ic4FoP5.png)
 
 For more information on how to play the specific Gamemode, click the Gamemode below in which you want help
-1. [Survival](https://github.com/Adityakhalkar/MCI-Server/wiki/Survival) 
-2. [OneBlock](https://github.com/Adityakhalkar/MCI-Server/wiki/Minigames)
-3. [Minigames](https://github.com/Adityakhalkar/MCI-Server/wiki/Minigames) 
+1. [Survival](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival) 
+2. [OneBlock](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Minigames)
+3. [Minigames](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Minigames) 
 
 * Credits to this Wiki:- **MeekOmni, Undercover, elli0t43 and TheGlitch2727**
