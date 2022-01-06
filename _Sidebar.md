@@ -1,7 +1,7 @@
 
 ![MCI logo](https://media.discordapp.net/attachments/901843180318760970/928522594188148757/mci_wiki_logo.png)
 
-# Home 
+# Minecraft India Network 
 ### [Welcome!](https://github.com/MCIndiaNetwork/MCI-Server/wiki#welcome-to-the-mci-server-wiki)
 ### [How to get started?](https://github.com/MCIndiaNetwork/MCI-Server/wiki#how-to-get-started)
 ### [How to play?](https://github.com/MCIndiaNetwork/MCI-Server/wiki#how-to-play)
