@@ -8,8 +8,8 @@
 * After you connect to the OneBlock server, do /ob to get to your own OneBlock island , once you are there you will yourself standing on a block and nothing else around, now just mine the OneBlock, dont worry you wont fall off the oneblock while mining it, now expand the island by playing blocks you get from OneBlock around the OneBlock, Remember there is a scarcity of items here, so use knowingly.
 
 There is just one Helpful command in OneBlock that gives list of all other commands
-**/ob help**
-To know the commands for adding anyone else to your oneblock team, just type 
+**/ob help**.
+To know the commands for adding anyother player to your oneblock team, just type 
 **/ob team help**
 
 ## Ranks
