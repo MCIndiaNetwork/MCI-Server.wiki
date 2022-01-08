@@ -9,3 +9,4 @@
 # [Survival](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival)
 # [OneBlock](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock)
 # [Minigames](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Minigames)
+# [Social Links](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Social-Links)
