@@ -1,4 +1,4 @@
-Among The multiple Gamemodes we provide we also make sure that everyone has a wonderful time without any issues
+* Among The multiple Gamemodes we provide we also make sure that everyone has a wonderful time without any issues
 and to also keep everyone updated with latest news on events and updates related about our Server.
 
 # **[Discord](https://discord.gg/VGfasZ8Ner)**
@@ -20,10 +20,10 @@ Hang Out With People In Voice Channels, Take Part in Regular Giveaways and a lot
 
 ![Instagram](https://cdn.discordapp.com/attachments/891528198679052368/929359441806098472/Screenshot_5.png)
 
-Build Showcase And Server News Awaits You on our very own Instagram Page. Follow us to get information about the server and some beautiful wallpapers from MCI.
+* Build Showcase And Server News Awaits You on our very own Instagram Page. Follow us to get information about the server and some beautiful wallpapers from MCI.
 
 # **[Youtube](https://www.youtube.com/channel/UCTPd3-nfEhOeGrx0rlHLPPQ)**
 
 ![Youtube](https://cdn.discordapp.com/attachments/750522083657777193/929361759461056612/Screenshot_2.png)
 
-Streams Based on Server Upcoming Event Updates and Meme Reviews.
+* Streams Based on Server Upcoming Event Updates and Meme Reviews.
