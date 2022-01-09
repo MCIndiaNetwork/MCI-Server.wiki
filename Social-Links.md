@@ -1,7 +1,7 @@
 * Among The multiple Gamemodes we provide we also make sure that everyone has a wonderful time without any issues
 and to also keep everyone updated with latest news on events and updates related about our Server.
 
-# **[Discord](https://discord.gg/VGfasZ8Ner)**
+## **[Discord](https://discord.gg/VGfasZ8Ner)**
 
 ![Discord](https://cdn.discordapp.com/attachments/891528198679052368/929356182672510996/Screenshot_3.png)
 
@@ -16,13 +16,13 @@ Hang Out With People In Voice Channels, Take Part in Regular Giveaways and a lot
                                   play.mcindia.net and after logging in, type /discord link in the lobby.
                                   Then simply message @MCI Survival ChatBot bot with the four digit code displayed in game.
 
-# **[Instagram](https://www.instagram.com/mcindia_official/)**
+## **[Instagram](https://www.instagram.com/mcindia_official/)**
 
 ![Instagram](https://cdn.discordapp.com/attachments/891528198679052368/929359441806098472/Screenshot_5.png)
 
 * Build Showcase And Server News Awaits You on our very own Instagram Page. Follow us to get information about the server and some beautiful wallpapers from MCI.
 
-# **[Youtube](https://www.youtube.com/channel/UCTPd3-nfEhOeGrx0rlHLPPQ)**
+## **[Youtube](https://www.youtube.com/channel/UCTPd3-nfEhOeGrx0rlHLPPQ)**
 
 ![Youtube](https://cdn.discordapp.com/attachments/750522083657777193/929361759461056612/Screenshot_2.png)
 
