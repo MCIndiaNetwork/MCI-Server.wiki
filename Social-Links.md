@@ -9,12 +9,12 @@ and to also keep everyone updated with latest news on events and updates related
 Here You Can Chat with other players on the Server, Get Help Regarding your Issues,
 Hang Out With People In Voice Channels, Take Part in Regular Giveaways and a lot more.
 
-* checkout #guides channel for some basic video guides if you are stuck somewhere.
+* checkout `#guides` channel for some basic video guides if you are stuck somewhere.
 
 * Join discord and get verified ,    
                                   To Link Minecraft India Network discord and your MCI Server In Game Account, log on to the sever via the ip 
                                   play.mcindia.net and after logging in, type /discord link in the lobby.
-                                  Then simply message @MCI Survival ChatBot bot with the four digit code displayed in game.
+                                  Then simply message `@MCI Survival ChatBot` with the four digit code displayed in game.
 
 ## **[Instagram](https://www.instagram.com/mcindia_official/)**
 
