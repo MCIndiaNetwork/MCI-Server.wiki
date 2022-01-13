@@ -106,7 +106,7 @@ Use /party create to make a party and then /party invite to invite your all frie
 ### how to setup a shop in market?
 * click any villager without job and it will show that you need to get 10 MCI coin stacks for making it, 
 **OR**
-* you can buy a shopkeeper from [Donation website](https://mcindia.net/donation/)
+* you can buy a shopkeeper from [Donation website](https://mcindia.net/shop/)
 
 ## MCI-Coins
 * MCI-Coins are the most important Currency in the server. they look like emerald and have name written on it in MCI colors
