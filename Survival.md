@@ -95,15 +95,22 @@ Use `/party` create to make a party and then /party invite to invite your all fr
 * Ranks are very useful feature of survival, you get a lot of perks when you rank up, so if you have ingame currency to do that and have playtime(`/playtime`) to do it, then I would highly suggest doing as you get kits from the ranks, like `/kit nobleman` will give you a kit containing armour and special sword and tools
 * There are 7 ranks available Right now(all the prices written down are ingame currency):
 1. **Nobleman** ($100000) **[**12 hours of playtime required**]** : this rank is the first rank you can get in the server, unlocks nobleman kit and gives **[N]** tag after your name(suffix).
+
 2. **Monarch** ($200000) **[**24 hours playtime required**]** : second rank, that makes us available the Monarch kit, access to workstations shop in /shop, and **[M]** tag.
+
 3. **Respected** ($400000) **[**2 days of playtime required**]** : 3rd rank, gives Respected kit, allows to hire a shopkeeper in /warps market and **[R]** tag.
+
 4. **Barron (**$1000000) **[**4 days of playtime**]** : last rank that you can get with currency, gives barron kit, access to potions shop in /shop, a player vault, accessible with **/pv 1**, and a **[B]** tag.
+
 
 **Now all the ranks ahead of this can be acquired by getting the Rankup book, it is sold by Arthur and Kingsman in the Spawn(Find them as they are NPC and its a part of story)**
 
-5. **Lord/Lady** (10 Lode coins) **[**10 days of playtime**]** : First rank that you can get with MCI-Coins, gives Lord/Lady kit, **[L]** tag
-6. **Duke/Duchess** (30 lode coins) **[**15 days of playtime**]** : Second rank that you can get with MCI-Coins, gives Duke/Duchess kit, access to the Enchant shop in /shop, **[D]** tag
-7. **Saint** (60 Lode coins) **[**20 days of playtime**]** : Last rank that anyone can get. gives Saint kit, Access to the particles (donor special feature), **[S]** tag
+5. **Lord/Lady** (10 Lode coins) **[**10 days of playtime**]** : First rank that you can get with MCI-Coins, gives Lord/Lady kit, **[L]** tag.
+
+6. **Duke/Duchess** (30 lode coins) **[**15 days of playtime**]** : Second rank that you can get with MCI-Coins, gives Duke/Duchess kit, access to the Enchant shop in /shop, **[D]** tag.
+
+7. **Saint** (60 Lode coins) **[**20 days of playtime**]** : Last rank that anyone can get. gives Saint kit, Access to the particles (donor special feature), **[S]** tag.
+
 ## Market
 * Some of the things aren't there in /shop, so you can buy them in /warps market, here the currency to trade is MCI-Coins
 
