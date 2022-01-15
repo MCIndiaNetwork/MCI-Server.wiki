@@ -7,38 +7,39 @@ So now to start with survival first do /tpr and you will teleported to a random 
 after this start and acquiring some armour you can open up for Slimefun after getting redstone and some basic setup.
 
 ### List of some useful commands:
-* **/sethome** : this command will set a place as your home at the place you do this command. 
-* **/home** : with this command you can teleport to the home you set with the above command.
-* **/trade** : this command is used to trade with someone else . usage - /trade [playername]
-* **/shop** : this command opens up a shop interface for you, you can sell items in the shop to earn money with which you can buy other things from shop or rankup
-* **/ranks** : this command is used to access the rank interface, there are some ranks in the server which can be bought by ingame money and MCI coins
-* **/ec** : this command opens up a enderchest without even making one, you can access to more number of slots from enderchest if you run out of inventory slots
-* **/sb toggle** : this command is used to either disable or enable the text on the right of the screen which displays your name, balance, number of claimblocks , server name
-* **/kit** : this command is used to access the kits that server offers for the ranked players, at start you get 2 kits, starter tool and claim tool
-* **/wb** : this command opens up a crafting table for you if you dont have it with you, you can use this command to access crafting table
-* **/mail** : this command sends a mail to the player, now when player logs in the server you can still reach out to him, without even being online at the same time. usage-  /mail send [playername] {message}
-* **/msg** : this command is used to talk to a specific person in personal, without letting the chat being public. usage - /msg [playername] {message}
-* **/r** : this command is to reply a person privately whom you did /msg 
-* **/bal** : to check the balance you have
-* **/baltop** : to see who has the most earned money in the game
-* **/back** : this command is used to get back to the place where you have died. making it easy for you to collect your items faster [**PS**: the command doesnt work if you have died in nether or end world, as most of people die there because of lava or falling into the void]
-* **/ignore** : if at any instance, some one from the chat is irritating you or disturbing in some way you can use /ignore [playername] to ignore all the messages from the person
-* **/pay** : this command is used to send money to someone for any item or as a gift, but **BE CAREFUL** as some instances of getting scammed can happen with this, so stay alert and also do maximize trading in the ingame currency MCI-coins, as they are pretty safe if you hover over them you can see its name
-* **/playtime** : this command shows the amount of time you are playing on the server
-* **/spawn** : this command teleports you to the MCI-spawn which has many beautiful places to visit, so visit for once
-* **/tpa** : this command is used to teleport **to** a player, the player needs to accept the teleportation request in order to work
-* **/tpaccept** : this command is used to accept the teleportation request of some other player. only accept this if you are sure, because people trap you too. also if the request is not accepted it will be expired in 120 secs = 2 mins
-* **/tpahere** : this command is used to teleport a player **to you** 
-* **/trapped** : this command is used to escape from traps to safer place in 10 secs 
-* **/remhome** : removes the set home
-* **/remignore/unignore** : unignores a player and you can see his messages again
-* **/rules** : Read all the rules given in it and act accordingly or else we may need to take harsh actions
-* **/pv** : this command is unlocked when you access the barron rank from /ranks, it adds a special inventory for you 
-* **/ping** : this command is used to know about the current ping you have
-* **/sit** : this command is used to sit on a place 
-* **/lay** : this command is used to make you appear sleep in a place
-* **/suicide** : this command is used to make you die, useful if you are struck in a situation from which you cant get out and you dont own the place ( specifially for Minecraft glitches)
-* **/discord** : this command pops up a message in chat to lead you to the beautiful Discord community
+* **/sethome** : This command will set a place as your home at the place you do this command. 
+* **/home** : You can teleport to the home you set with the above command.
+* **/trade** : Useful to trade with any player. Usage - /trade [playername].
+* **/shop** : Opens up a shop interface for you, you can sell items in the shop to earn money with which you can buy other things from shop or rankup.
+* **/ranks** : Used to access the rank interface, there are some ranks in the server which can be bought by ingame money and the higher ranks can be bought with MCI coins.
+* **/ec** : Opens up a enderchest without even making one, you can keep all the important stuff of yours there, none can access your enderchest, the best way to keep all of your stuff safe, can also be used to add inventory slots when your inventory is full.
+* **/sb toggle** : Used to either disable or enable the text on the right of the screen which displays your name, balance, number of claimblocks , server name, and many other useful informations.
+* **/kit** : This command is used to access the kits that server offers for the ranked players, at start you get 2 kits, starter tool and claim tool
+* **/wb** : Opens up a crafting table for you if you dont have it with you, you can use this command to access crafting table
+* **/mail** : Useful for sending a mail to the player, now when player logs in the server you can still reach out to him, without even being online at the same time. usage-  /mail send [playername] {message}.
+* **/msg** : This command is used to talk to a specific person in personal, without letting the chat being public. usage - /msg [playername] {message}
+* **/r** : Reply a player privately whom you already privately messaged once. 
+* **/bal** : To check the balance you have.
+* **/baltop** : To see who has is the richest player in terms of currency.
+* **/back** : This command is used to get back to the place where you have died. Making it easy for you to collect your items faster [**PS**: the command doesn't work if you have died in nether or end world, as most of people die there because of lava or falling into the void]
+* **/ignore** : If at any instance, some one from the chat is irritating you or disturbing in some way you can use /ignore [playername] to ignore all the messages from the person.
+
+* **/remignore/unignore** : Unignores a player and you can see his messages again.
+* **/pay** : This command is used to send money to someone for any item or as a gift, but **BE CAREFUL** as some instances of getting scammed can happen with this, so stay alert and also do maximize trading with the MCI-coins rather than in game money, as they are pretty safe if you hover over them you can check its name.
+* **/playtime** : This command shows the amount of time you are played on the server, you need a specific amount of playtime for getting a rank.
+* **/spawn** : Teleports you to the MCI-spawn which has many beautiful places to visit, do check it out.
+* **/tpa** : This command is used to teleport **to** a player, the player needs to accept the teleportation request in order for it to work.
+* **/tpaccept** : Used to accept the teleportation request of some other player. Only accept this if you are sure, because people trap you too. Also if the request is not accepted it will be expired in 120 secs = 2 mins.
+* **/tpahere** : This command is used to teleport a player **to you**. 
+* **/trapped** : Used to escape from traps to safer place in 10 secs. 
+* **/remhome** : Removes the set home.
+* **/rules** : Read all the rules given in it and act accordingly or else we may need to take harsh actions.
+* **/pv** : This command is unlocked when you access the barron rank from /ranks, it adds a special inventory for you. 
+* **/ping** : Useful to know about the current ping you have.
+* **/sit** : This command is used to sit on a place. 
+* **/lay** : This command is used to make you appear sleep in a place.
+* **/suicide** : This command is used to die, useful if you are struck in a situation from which you cant get out and you don't own the place (specifically for Minecraft glitches).
+* **/discord** : This command pops up a message in chat to lead you to the Friendly Discord community.
 
 ## Warps 
 * There are certain Warps setup, which will teleport you very quickly from one place to another like :- 
@@ -47,7 +48,8 @@ after this start and acquiring some armour you can open up for Slimefun after ge
 all these crates require a crate key to open, which can be bought from /crates command for ingame money and by voting for the server.
 3. **PVP Arena** : Show off your PVP skills and your armor in here
 4. **XPfarm** : A area to grind XP from the specially made mobs which deal heavy damage, but give a lot of XP, also have a chance to give MCI-Coins
-5. **Jails** : wondering where do the hackers and griefers go after they are caught? well they are transferred to the Jails which isa place of hell for them 
+5. **Jails** : Wondering where do the hackers and griefers go after they are caught? Well they are transferred to the Jails which is a place of hell for them.
+6. **Trade** : The safest place for you to trade with anyother player, be sure to have enough space in your inventory.
 ![Warps menu](https://i.imgur.com/fvYsz7K.png)
 
 ## Voting 
