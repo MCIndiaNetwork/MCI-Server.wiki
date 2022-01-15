@@ -1,4 +1,3 @@
-# OneBlock
 <div align=center>
     <img src="https://media.discordapp.net/attachments/758064751812149259/911870615294713906/unknown.png?width=1044&height=538"/>
 </div>
