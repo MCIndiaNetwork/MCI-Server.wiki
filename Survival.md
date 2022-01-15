@@ -1,4 +1,3 @@
-# Survival
 
 <div align=center>
     <img src="https://media.discordapp.net/attachments/758064751812149259/891855801558372482/2021-09-27_06.40.43.png?width=1044&height=538"/>
