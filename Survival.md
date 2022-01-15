@@ -12,39 +12,39 @@ So now to start with survival first do /tpr and you will teleported to a random 
 after this start and acquiring some armour you can open up for Slimefun after getting redstone and some basic setup.
 
 ### List of some useful commands:
-* **/sethome** : This command will set a place as your home at the place you do this command. 
-* **/home** : You can teleport to the home you set with the above command.
-* **/trade** : Useful to trade with any player. Usage - /trade [playername].
-* **/shop** : Opens up a shop interface for you, you can sell items in the shop to earn money with which you can buy other things from shop or rankup.
-* **/ranks** : Used to access the rank interface, there are some ranks in the server which can be bought by ingame money and the higher ranks can be bought with MCI coins.
-* **/ec** : Opens up a enderchest without even making one, you can keep all the important stuff of yours there, none can access your enderchest, the best way to keep all of your stuff safe, can also be used to add inventory slots when your inventory is full.
-* **/sb toggle** : Used to either disable or enable the text on the right of the screen which displays your name, balance, number of claimblocks , server name, and many other useful informations.
-* **/kit** : This command is used to access the kits that server offers for the ranked players, at start you get 2 kits, starter tool and claim tool
-* **/wb** : Opens up a crafting table for you if you dont have it with you, you can use this command to access crafting table
-* **/mail** : Useful for sending a mail to the player, now when player logs in the server you can still reach out to him, without even being online at the same time. usage-  /mail send [playername] {message}.
-* **/msg** : This command is used to talk to a specific person in personal, without letting the chat being public. usage - /msg [playername] {message}
-* **/r** : Reply a player privately whom you already privately messaged once. 
-* **/bal** : To check the balance you have.
-* **/baltop** : To see who has is the richest player in terms of currency.
-* **/back** : This command is used to get back to the place where you have died. Making it easy for you to collect your items faster [**PS**: the command doesn't work if you have died in nether or end world, as most of people die there because of lava or falling into the void]
-* **/ignore** : If at any instance, some one from the chat is irritating you or disturbing in some way you can use /ignore [playername] to ignore all the messages from the person.
+* `/sethome` : This command will set a place as your home at the place you do this command. 
+* `/home` : You can teleport to the home you set with the above command.
+* `/trade` : Useful to trade with any player. Usage - `/trade [playername]`.
+* `/shop` : Opens up a shop interface for you, you can sell items in the shop to earn money with which you can buy other things from shop or rankup.
+* `/ranks` : Used to access the rank interface, there are some ranks in the server which can be bought by ingame money and the higher ranks can be bought with MCI coins.
+* `/ec` : Opens up a enderchest without even making one, you can keep all the important stuff of yours there, none can access your enderchest, the best way to keep all of your stuff safe, can also be used to add inventory slots when your inventory is full.
+* `/sb toggle` : Used to either disable or enable the text on the right of the screen which displays your name, balance, number of claimblocks , server name, and many other useful informations.
+* `/kit` : This command is used to access the kits that server offers for the ranked players, at start you get 2 kits, starter tool and claim tool
+* `/wb` : Opens up a crafting table for you if you dont have it with you, you can use this command to access crafting table
+* `/mail` : Useful for sending a mail to the player, now when player logs in the server you can still reach out to him, without even being online at the same time. usage-  `/mail send [playername] {message}`.
+* `/msg` : This command is used to talk to a specific person in personal, without letting the chat being public. usage - `/msg [playername] {message}`/
+* `/r` : Reply a player privately whom you already privately messaged once. 
+* `/bal` : To check the balance you have.
+* `/baltop` : To see who has is the richest player in terms of currency.
+* `/back` : This command is used to get back to the place where you have died. Making it easy for you to collect your items faster. [**PS**: the command doesn't work if you have died in nether or end world, as most of people die there because of lava or falling into the void]
+* `/ignore` : If at any instance, some one from the chat is irritating you or disturbing in some way you can use `/ignore [playername]` to ignore all the messages from the person.
 
-* **/remignore/unignore** : Unignores a player and you can see his messages again.
-* **/pay** : This command is used to send money to someone for any item or as a gift, but **BE CAREFUL** as some instances of getting scammed can happen with this, so stay alert and also do maximize trading with the MCI-coins rather than in game money, as they are pretty safe if you hover over them you can check its name.
-* **/playtime** : This command shows the amount of time you are played on the server, you need a specific amount of playtime for getting a rank.
-* **/spawn** : Teleports you to the MCI-spawn which has many beautiful places to visit, do check it out.
-* **/tpa** : This command is used to teleport **to** a player, the player needs to accept the teleportation request in order for it to work.
-* **/tpaccept** : Used to accept the teleportation request of some other player. Only accept this if you are sure, because people trap you too. Also if the request is not accepted it will be expired in 120 secs = 2 mins.
-* **/tpahere** : This command is used to teleport a player **to you**. 
-* **/trapped** : Used to escape from traps to safer place in 10 secs. 
-* **/remhome** : Removes the set home.
-* **/rules** : Read all the rules given in it and act accordingly or else we may need to take harsh actions.
-* **/pv** : This command is unlocked when you access the barron rank from /ranks, it adds a special inventory for you. 
-* **/ping** : Useful to know about the current ping you have.
-* **/sit** : This command is used to sit on a place. 
-* **/lay** : This command is used to make you appear sleep in a place.
-* **/suicide** : This command is used to die, useful if you are struck in a situation from which you cant get out and you don't own the place (specifically for Minecraft glitches).
-* **/discord** : This command pops up a message in chat to lead you to the Friendly Discord community.
+* `/remignore/unignore` : Unignores a player and you can see his messages again.
+* `/pay` : This command is used to send money to someone for any item or as a gift, but **BE CAREFUL** as some instances of getting scammed can happen with this, so stay alert and also do maximize trading with the MCI-coins rather than in game money, as they are pretty safe if you hover over them you can check its name.
+* `/playtime` : This command shows the amount of time you are played on the server, you need a specific amount of playtime for getting a rank.
+* `/spawn` : Teleports you to the MCI-spawn which has many beautiful places to visit, do check it out.
+* `/tpa` : This command is used to teleport **to** a player, the player needs to accept the teleportation request in order for it to work.
+* `/tpaccept` : Used to accept the teleportation request of some other player. Only accept this if you are sure, because people trap you too. Also if the request is not accepted it will be expired in 120 secs = 2 mins.
+* `/tpahere` : This command is used to teleport a player **to you**. 
+* `/trapped` : Used to escape from traps to safer place in 10 secs. 
+* `/remhome` : Removes the set home.
+* `/rules` : Read all the rules given in it and act accordingly or else we may need to take harsh actions.
+* `/pv` : This command is unlocked when you access the barron rank from `/ranks`, it adds a special inventory for you. 
+* `/ping` : Useful to know about the current ping you have.
+* `/sit` : This command is used to sit on a place. 
+* `/lay` : This command is used to make you appear sleep in a place.
+* `/suicide` : This command is used to die, useful if you are struck in a situation from which you cant get out and you don't own the place (specifically for Minecraft glitches).
+* `/discord` : This command pops up a message in chat to lead you to the Friendly Discord community.
 
 ## Warps 
 * There are certain Warps setup, which will teleport you very quickly from one place to another like :- 
@@ -70,19 +70,19 @@ voting links are:-
 
 ## Party 
 * Party is a feature with which you can join your friends and talk with them in one messaging system dedicated to your team specially
-Use /party create to make a party and then /party invite to invite your all friends
+Use `/party` create to make a party and then /party invite to invite your all friends
 
 ## Claims 
 * Claims are a very important thing in the server, they help you secure your claimed area and doesnt allow anyone to build in the area.
 ### How to claim? 
-1) do /kits claimtool to get yourself a golden shovel if you dont have already
+1) do `/kits claimtool` to get yourself a golden shovel if you dont have already
 2) right click a corner of the area with the golden shovel where you want to claim
 3) go on the another corner and again right click with the shovel 
 4) done!, now the place is yours
 
 ![claiming](https://jrnetwork.net/uploads/monthly_2018_08/image.png.2560d2cfde78341234cd123a475e9eda.png)
 
-* you can also give trust to the place by the command /trust [playername] , by standing inside the claim you give the person the trust to the specific claim only, but by standing outside the claim you give the person trust to all your claims. ( **PS** - trusting players is on you, if someone griefs your place having trust to it, we cant do anything for it)
+* you can also give trust to the place by the command `/trust [playername]` , by standing inside the claim you give the person the trust to the specific claim only, but by standing outside the claim you give the person trust to all your claims. ( **PS** - trusting players is on you, if someone griefs your place having trust to it, we cant do anything for it)
 
 ## Shop
 * this is a plugin, from where you can buy all things you want
@@ -93,18 +93,18 @@ Use /party create to make a party and then /party invite to invite your all frie
 * because some of the access to the shop menus come up with ranks as mentioned below.
 
 ## Ranks
-* Ranks are very useful feature of survival, you get a lot of perks when you rank up, so if you have ingame currency to do that and have playtime(/playtime) to do it, then I would highly suggest doing as you get kits from the ranks, like **/kit nobleman** will give you a kit containing armour and special sword and tools
+* Ranks are very useful feature of survival, you get a lot of perks when you rank up, so if you have ingame currency to do that and have playtime(`/playtime`) to do it, then I would highly suggest doing as you get kits from the ranks, like `/kit nobleman` will give you a kit containing armour and special sword and tools
 * There are 7 ranks available Right now(all the prices written down are ingame currency):
-1. **Nobleman** ($100000){12 hours of playtime required] : this rank is the first rank you can get in the server, unlocks nobleman kit and gives [N] tag before your name
-2. **Monarch** ($200000){24 hours playtime required} : second rank, that makes us available the Monarch kit, access to workstations shop in /shop, and [M] tag
-3. **Respected** ($400000){2 days of playtime required} : 3rd rank, gives Respected kit, allows to hire a shopkeeper in /warps market and [R] tag
-4. **Barron (**$1000000){4 days of playtime} : last rank that you can get with currency, gives barron kit, access to potions shop in /shop, a player vault, accessible with **/pv 1**, and a [B]tag
+1. **Nobleman** ($100000) **[**12 hours of playtime required**]** : this rank is the first rank you can get in the server, unlocks nobleman kit and gives **[N]** tag after your name(suffix).
+2. **Monarch** ($200000) **[**24 hours playtime required**]** : second rank, that makes us available the Monarch kit, access to workstations shop in /shop, and **[M]** tag.
+3. **Respected** ($400000) **[**2 days of playtime required**]** : 3rd rank, gives Respected kit, allows to hire a shopkeeper in /warps market and **[R]** tag.
+4. **Barron (**$1000000) **[**4 days of playtime**]** : last rank that you can get with currency, gives barron kit, access to potions shop in /shop, a player vault, accessible with **/pv 1**, and a **[B]** tag.
 
 **Now all the ranks ahead of this can be acquired by getting the Rankup book, it is sold by Arthur and Kingsman in the Spawn(Find them as they are NPC and its a part of story)**
 
-5. **Lord/Lady**(10 Lode coins){10 days of playtime} : First rank that you can get with MCI-Coins, gives Lord/Lady kit, [L] tag
-6. **Duke/Duchess**(30 lode coins){15 days of playtime} : Second rank that you can get with MCI-Coins, gives Duke/Duchess kit, access to the Enchant shop in /shop, [D] tag
-7. **Saint**(60 Lode coins){20 days of playtime} : Last rank that anyone can get. gives Saint kit, Access to the particles (donor special feature), [S] tag
+5. **Lord/Lady** (10 Lode coins) **[**10 days of playtime**]** : First rank that you can get with MCI-Coins, gives Lord/Lady kit, **[L]** tag
+6. **Duke/Duchess** (30 lode coins) **[**15 days of playtime**]** : Second rank that you can get with MCI-Coins, gives Duke/Duchess kit, access to the Enchant shop in /shop, **[D]** tag
+7. **Saint** (60 Lode coins) **[**20 days of playtime**]** : Last rank that anyone can get. gives Saint kit, Access to the particles (donor special feature), **[S]** tag
 ## Market
 * Some of the things aren't there in /shop, so you can buy them in /warps market, here the currency to trade is MCI-Coins
 
@@ -117,8 +117,8 @@ Use /party create to make a party and then /party invite to invite your all frie
 
 ## MCI-Coins
 * MCI-Coins are the most important Currency in the server. they look like emerald and have name written on it in MCI colors
-* you can buy things for MCI-Coins in the MCI-Market, you can buy ranks further than that of barron from /ranks, you can buy things from NPC's around the spawn for MCI-Coins
-* MCI-Coins then later can be changed to the MCI-Coin stacks(which look like enchanted emerald block) from **/warps bank**, MCI-Coin stacks to LodeCoin(which look like enchanted lodestone)
+* you can buy things for MCI-Coins in the MCI-Market, you can buy ranks further than that of barron from `/ranks`, you can buy things from NPC's around the spawn for MCI-Coins
+* MCI-Coins then later can be changed to the MCI-Coin stacks(which look like enchanted emerald block) from `/warps bank`, MCI-Coin stacks to **LodeCoin**(which look like enchanted lodestone)
 
 ![MCI coin and coin stack](https://i.imgur.com/3ME2av9.png)
 
