@@ -3,8 +3,8 @@
 
 Survival is a Gamemode in which you have endless possibilities to do, you can make a farm and live peacefully looking at your animals and on the other side you can make the strongest armour and gear possible to make you Immortal in the game, you can build yourself a small house and on the other side you can make yourself a huge castle for a King/Queen which is **you**.
 
-So now to start with survival first do /tpr and you will teleported to a random place in the world to start your adventure!.
-after this start and acquiring some armour you can open up for Slimefun after getting redstone and some basic setup
+So now to start with survival first do /tpr and you will teleported to a random place in the world to start your adventure!
+after this start and acquiring some armour you can open up for Slimefun after getting redstone and some basic setup.
 
 ### List of some useful commands:
 * **/sethome** : this command will set a place as your home at the place you do this command. 
