@@ -1,6 +1,6 @@
 ## What are Minigames?
 * These are fun games to play with your friends, which test your PVP skills, building skills and agility in the game
-## how to play these games?
+## How to play these gamemods?
 * lets go with all of them step by step
 1. **Quake** :- In this game, the goal is to not fall down the platform, and to survive till last. so you will be given a gun(minecraft hoe actually) and you can hit bombs on other player's platforms and you can make them fall down, right click to throw bombs and left click to dash forward          
 2. **TNT Tag** :- In this game, you and your friend will spawn at one place and 2 of you will be a TNT carrier(called as IT), you have to run away from the IT and IT have to punch you to transfer their bombs on you, if the IT cannot punch(tag) someone in the given time, then he will blow up and will be eliminated.
