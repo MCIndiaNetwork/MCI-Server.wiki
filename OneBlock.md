@@ -5,7 +5,7 @@
 * OneBlock has its own dedicated XPfarm and PVP arena. Instead of having the 1.9+ update pvp system it has the 1.8 pvp system.
 
 ## How to Start in OneBlock?
-* After you connect to the OneBlock server, do /ob to get to your own OneBlock island , once you are there you will yourself standing on a block and nothing else around, now just mine the OneBlock, dont worry you wont fall off the oneblock while mining it, now expand the island by playing blocks you get from OneBlock around the OneBlock, Remember there is a scarcity of items here, so use knowingly.
+* After you connect to the OneBlock server, do /ob to get to your own OneBlock island , once you are there you will find yourself standing on a block and nothing else around, now just mine the OneBlock, dont worry you wont fall off the oneblock while mining it, now expand the island by playing blocks you get from OneBlock around the OneBlock, Remember there is a scarcity of items here, so use knowingly.
 
 There is just one Helpful command in OneBlock that gives list of all other commands
 **/ob help**.
