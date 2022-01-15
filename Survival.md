@@ -1,4 +1,9 @@
 # Survival
+
+<div align=center>
+    <img src="https://media.discordapp.net/attachments/758064751812149259/891855801558372482/2021-09-27_06.40.43.png?width=1044&height=538"/>
+</div>
+
 ## How to play survival?
 
 Survival is a Gamemode in which you have endless possibilities to do, you can make a farm and live peacefully looking at your animals and on the other side you can make the strongest armour and gear possible to make you Immortal in the game, you can build yourself a small house and on the other side you can make yourself a huge castle for a King/Queen which is **you**.
