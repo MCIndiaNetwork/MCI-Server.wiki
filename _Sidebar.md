@@ -1,4 +1,3 @@
-
 ![MCI logo](https://media.discordapp.net/attachments/901843180318760970/928522594188148757/mci_wiki_logo.png)
 
 # Minecraft India Network 
@@ -6,6 +5,8 @@
 ### [How to get started?](https://github.com/MCIndiaNetwork/MCI-Server/wiki#how-to-get-started)
 ### [How to play?](https://github.com/MCIndiaNetwork/MCI-Server/wiki#how-to-play)
 
+
+<!--- Survival --->
 # [Survival](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival)
 * [How to play survival ?](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#how-to-play-survival)
   - [List of some useful commands](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#list-of-some-useful-commands)
@@ -26,7 +27,7 @@
 * [Slimefun](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#slimefun)
 * [Slimefun Addons](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#slimefun-addons-)
 
-
+<!--- Oneblock --->
 # [OneBlock](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock)
 * [How to get started in Oneblock?](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#how-to-start-in-oneblock)
 * [Ranks](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#ranks)
@@ -47,6 +48,11 @@
   - [Features](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#features)
 * [FAQ](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#faq)
 
-# [Minigames](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Minigames)
 
+<!--- Minigames --->
+# [Minigames](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Minigames)
+* [What are Minigames?](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Minigames#what-are-minigames)
+* [How to play these gamemodes?](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Minigames#how-to-play-these-games)
+
+<!--- Social Links --->
 # [Social Links](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Social-Links)
