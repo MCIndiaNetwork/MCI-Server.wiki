@@ -27,10 +27,25 @@
 * [Slimefun Addons](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#slimefun-addons-)
 
 
-
-
-
 # [OneBlock](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock)
+* [How to get started in Oneblock?](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#how-to-start-in-oneblock)
+* [Ranks](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#ranks)
+* [mcMMO](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#mcmmo)
+  - [Primary Skills](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#primary-skills)
+  - [Combat Skills](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#combat-skills)
+  - [Archery](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#archery)
+  - [Axes](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#axes)
+  - [Sword](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#sword)
+  - [Unarmed](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#unarmed)
+  - [Fishing](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#fishing)
+  - [Herbalism](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#herbalism)
+  - [Mining](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#mining)
+  - [Alchemy](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#alchemy)
+  - [Repair](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#repair)
+  - [Child Skills](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#child-skills)
+  - [Greenhouse](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#greenhouse)
+  - [Features](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#features)
+* [FAQ](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock#faq)
 
 # [Minigames](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Minigames)
 
