@@ -1,5 +1,8 @@
 # OneBlock
-![OneBlock Spawn](https://media.discordapp.net/attachments/758064751812149259/911870615294713906/unknown.png?width=1044&height=538)
+<div align=center>
+    <img src="https://media.discordapp.net/attachments/758064751812149259/911870615294713906/unknown.png?width=1044&height=538"/>
+</div>
+
 * OneBlock is a gamemode in which players have to spawn on an 1x1 platform. To obtain more blocks players have to break the platform. On breaking the platform, another block will spawn and this continues until you reach end of a phase. There are 10 phases in total and at the end of the last phase, it reverts to the first phase,
 
 * OneBlock has its own dedicated XPfarm and PVP arena. Instead of having the 1.9+ update pvp system it has the 1.8 pvp system.
