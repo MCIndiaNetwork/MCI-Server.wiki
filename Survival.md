@@ -144,7 +144,7 @@ Use `/party` create to make a party and then /party invite to invite your all fr
 * This is a special plugin which adds many things into the games, which make the game even more intresting
 all the info regarding the plugin is given in [Slimefun wiki](https://github.com/Slimefun/Slimefun4/wiki)
 for more information you could ask it on [Discord](https://discord.com/channels/608276513476968458/804576594352930826)
-## Slimefun addons:-
+## Slimefun addons
 there are some Slimefun addons added in the game which make you immortal and very intresting
 they are 
 1) [Infinity Expansion](https://github.com/Mooy1/InfinityExpansion)
