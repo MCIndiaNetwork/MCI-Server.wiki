@@ -284,55 +284,55 @@ Place a bucket of water (or more) in the hopper to cause snow to fall in cold bi
 Friendly biome-specific mobs may spawn in your greenhouse - the usual rules apply (be more than 24 blocks away).
 Enjoy!
 ## FAQ
-**Q~1** Can I use stained glass?
+**Q.** Can I use stained glass?
 
 -**>** Yes, you can. It's pretty.
 
-**Q~2** Can I fill my greenhouse full of water?
+**Q.** Can I fill my greenhouse full of water?
 
 -**>** Yes. That's an ocean.
 
-**Q~3** Will a squid spawn there?
+**Q.** Will a squid spawn there?
  
 -**>** Maybe... okay, yes it will, if it's a big enough ocean.
 
-**Q~4** How do I place a door high up in the wall if the wall is all glass? 
+**Q.** How do I place a door high up in the wall if the wall is all glass? 
 
 -**>** Place it on a hopper.
 
-**Q~5** How do I place a door on a hopper?
+**Q.** How do I place a door on a hopper?
 
 -**>** Crouch and then place it.
 
-**Q~6** Can I use metal doors?
+**Q.** Can I use metal doors?
 
 -**>** Yes.
 
-**Q~7** Can I use a trap door?
+**Q.** Can I use a trap door?
 
 -**>** Yes.
 
-**Q~8** Can I grow swamp flowers with this?
+**Q.** Can I grow swamp flowers with this?
 
 -**>** Yes. Make a swamp biome and use bonemeal.
 
-**Q~9** How much bonemeal is used to grow plants?
+**Q.** How much bonemeal is used to grow plants?
 
 -**>** One per successful plant.
 
-**Q~10** How much water do I need to put into the hopper to make it snow?
+**Q.** How much water do I need to put into the hopper to make it snow?
 
 -**>** One bucket of water (just the water) is used up every time it rains. This only happens 
   in cold biomes.
 
-**Q~11** Can I build a Nether greenhouse?
+**Q.** Can I build a Nether greenhouse?
 
 -**>** Try it and see... (Actually, you may need permission)
 
-**Q~12** Can I build greenhouses in the Nether?
+**Q.** Can I build greenhouses in the Nether?
 
 -**>** Yes. You can colonize the nether with them.
 
-**Q~13** What kind of mobs spawn in the biomes?
+**Q.** What kind of mobs spawn in the biomes?
 
 -**>** It's what you would expect, wolves in Cold Taiga, horses on plains, etc.
