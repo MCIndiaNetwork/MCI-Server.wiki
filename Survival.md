@@ -5,7 +5,7 @@
 
 ## How to play survival?
 
-Survival is a Gamemode in which you have endless possibilities to do, you can make a farm and live peacefully looking at your animals and on the other side you can make the strongest armour and gear possible to make you somewhat Immortal in the game but brace yourself, you can build yourself a small house and on the other side you can make yourself a huge castle for a King/Queen which is **you**.
+Survival is a Gamemode in which you have endless possibilities to do, you can make a farm and live peacefully looking at your animals and on the other side you can make the strongest armour and gear possible to make you somewhat Immortal in the game, you can build yourself a small house and on the other side you can make yourself a huge castle for a King/Queen which is **you**.
 
 Once you spawn in Survival for the first time, do /tpr and you will teleported to a random location in the world to start your adventure!
 after this start and acquiring some armour you can open up for Slimefun after getting redstone and some basic setup.
