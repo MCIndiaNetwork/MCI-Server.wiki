@@ -284,55 +284,55 @@ Place a bucket of water (or more) in the hopper to cause snow to fall in cold bi
 Friendly biome-specific mobs may spawn in your greenhouse - the usual rules apply (be more than 24 blocks away).
 Enjoy!
 ## FAQ
-* Can I use stained glass?
+**Q~1** Can I use stained glass?
 
-=> Yes, you can. It's pretty.
+-**>** Yes, you can. It's pretty.
 
-* Can I fill my greenhouse full of water?
+**Q~2** Can I fill my greenhouse full of water?
 
-=> Yes. That's an ocean.
+-**>** Yes. That's an ocean.
 
-* Will a squid spawn there?
+**Q~3** Will a squid spawn there?
  
-=> Maybe... okay, yes it will, if it's a big enough ocean.
+-**>** Maybe... okay, yes it will, if it's a big enough ocean.
 
-* How do I place a door high up in the wall if the wall is all glass? 
+**Q~4** How do I place a door high up in the wall if the wall is all glass? 
 
-=> Place it on a hopper.
+-**>** Place it on a hopper.
 
-* How do I place a door on a hopper?
+**Q~5** How do I place a door on a hopper?
 
-=> Crouch and then place it.
+-**>** Crouch and then place it.
 
-* Can I use metal doors?
+**Q~6** Can I use metal doors?
 
-=> Yes.
+-**>** Yes.
 
-* Can I use a trap door?
+**Q~7** Can I use a trap door?
 
-=> Yes.
+-**>** Yes.
 
-* Can I grow swamp flowers with this?
+**Q~8** Can I grow swamp flowers with this?
 
-=> Yes. Make a swamp biome and use bonemeal.
+-**>** Yes. Make a swamp biome and use bonemeal.
 
-* How much bonemeal is used to grow plants?
+**Q~9** How much bonemeal is used to grow plants?
 
-=> One per successful plant.
+-**>** One per successful plant.
 
-* How much water do I need to put into the hopper to make it snow?
+**Q~10** How much water do I need to put into the hopper to make it snow?
 
-=> One bucket of water (just the water) is used up every time it rains. This only happens 
+-**>** One bucket of water (just the water) is used up every time it rains. This only happens 
   in cold biomes.
 
-* Can I build a Nether greenhouse?
+**Q~11** Can I build a Nether greenhouse?
 
-=> Try it and see... (Actually, you may need permission)
+-**>** Try it and see... (Actually, you may need permission)
 
-* Can I build greenhouses in the Nether?
+**Q~12** Can I build greenhouses in the Nether?
 
-=> Yes. You can colonize the nether with them.
+-**>** Yes. You can colonize the nether with them.
 
-* What kind of mobs spawn in the biomes?
+**Q~13** What kind of mobs spawn in the biomes?
 
-=> It's what you would expect, wolves in Cold Taiga, horses on plains, etc.
+-**>** It's what you would expect, wolves in Cold Taiga, horses on plains, etc.
