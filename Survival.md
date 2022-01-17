@@ -54,9 +54,9 @@ all these crates require a crate key to open, which can be bought from /crates c
 4. **XPfarm** : A area to grind XP from the specially made mobs which deal heavy damage, but give a lot of XP, also have a chance to give MCI-Coins
 5. **Jails** : Wondering where do the hackers and griefers go after they are caught? Well they are transferred to the Jails which is a place of hell for them.
 6. **Trade** : The safest place for you to trade with anyother player, be sure to have enough space in your inventory.
-
-![Warps menu](https://i.imgur.com/fvYsz7K.png)
-
+<div align=centre>
+<img src="https://i.imgur.com/fvYsz7K.png">
+</div>
 ## Voting 
 * Voting helps to reach out the server to more number of people and for you more number of friends, so do /vote and vote the server , also don't forget, you will get gifts for this voting
 voting links are:-
