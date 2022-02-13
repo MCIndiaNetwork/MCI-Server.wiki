@@ -70,7 +70,7 @@ voting links are:-
 
 ## Party 
 * Party is a feature with which you can join your friends and talk with them in one messaging system dedicated to your team specially
-Use `/party` create to make a party and then `/party invite` to invite your all friends
+Use `/party create` to make a party and then `/party invite` to invite your all friends
 
 ## Claims 
 * Claims are a very important thing in the server, they help you secure your claimed area and doesn't allow anyone to build in the area.
