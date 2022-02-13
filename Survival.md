@@ -57,8 +57,8 @@ all these crates require a crate key to open, which can be bought from /crates c
 <div align=centre>
 <img src="https://i.imgur.com/fvYsz7K.png">
 </div>
-## Voting 
-* Voting helps to reach out the server to more number of people and for you more number of friends, so do /vote and vote the server , also don't forget, you will get gifts for this voting
+## Voting   
+* Voting helps to reach out the server to more number of people and for you more number of friends, so do /vote and vote the server , also don't forget, you will get gifts for this voting  
 
 voting links are:-
 1) [Vote 1](https://minecraft-mp.com/server/251366/vote/)   
