@@ -59,15 +59,16 @@ all these crates require a crate key to open, which can be bought from /crates c
 </div>
 ## Voting 
 * Voting helps to reach out the server to more number of people and for you more number of friends, so do /vote and vote the server , also don't forget, you will get gifts for this voting
+
 voting links are:-
-1) [Vote 1](https://minecraft-mp.com/server/251366/vote/)
-2) [Vote 2](https://www.planetminecraft.com/server/minecraft-india/vote/)
-3) [Vote 3](https://topg.org/Minecraft/in-612744)
-4) [Vote 4](https://minecraft-server.net/vote/SIRisCUBE/)
-5) [Vote 5](http://topminecraftservers.org/vote/15566)
-
-![Voting menu](https://i.imgur.com/lpjHOIP.png)
-
+1) [Vote 1](https://minecraft-mp.com/server/251366/vote/)   
+2) [Vote 2](https://www.planetminecraft.com/server/minecraft-india/vote/)  
+3) [Vote 3](https://topg.org/Minecraft/in-612744)  
+4) [Vote 4](https://minecraft-server.net/vote/SIRisCUBE/)  
+5) [Vote 5](http://topminecraftservers.org/vote/15566)  
+  
+![Voting menu](https://i.imgur.com/lpjHOIP.png)   
+ 
 ## Party 
 * Party is a feature with which you can join your friends and talk with them in one messaging system dedicated to your team specially
 Use `/party create` to make a party and then `/party invite` to invite your all friends
