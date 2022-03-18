@@ -297,7 +297,7 @@ Enjoy!
 -**>** Plenty
 -**>** Desolation
 -**>** The End 
-Then the cycle continues.
+-**>** Then the cycle continues.
 ## FAQ
 **Q.** Can I use stained glass?
 
