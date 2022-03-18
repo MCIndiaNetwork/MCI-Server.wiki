@@ -284,19 +284,19 @@ Place a bucket of water (or more) in the hopper to cause snow to fall in cold bi
 Friendly biome-specific mobs may spawn in your greenhouse - the usual rules apply (be more than 24 blocks away).
 Enjoy!
 
-####One Block Phases 
-**>** Plains
-**>** Underground
-**>** Winter
-**>** Ocean
-**>** Jungle
-**>** Swamp
-**>** Dungeon
-**>** Desert
-**>** The Nether
-**>** Plenty
-**>** Desolation
-**>** The End 
+#### One Block Phases 
+-**>** Plains
+-**>** Underground
+-**>** Winter
+-**>** Ocean
+-**>** Jungle
+-**>** Swamp
+-**>** Dungeon
+-**>** Desert
+-**>** The Nether
+-**>** Plenty
+-**>** Desolation
+-**>** The End 
 Then the cycle continues.
 ## FAQ
 **Q.** Can I use stained glass?
