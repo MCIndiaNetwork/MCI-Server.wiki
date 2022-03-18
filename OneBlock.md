@@ -283,6 +283,21 @@ Or place bonemeal in the hopper to have the greenhouse sprinkle bonemeal automat
 Place a bucket of water (or more) in the hopper to cause snow to fall in cold biomes. Snow will fall when it rains in the world. Each snowfall empties one bucket of water.
 Friendly biome-specific mobs may spawn in your greenhouse - the usual rules apply (be more than 24 blocks away).
 Enjoy!
+
+##One Block Phases 
+**>** Plains
+**>** Underground
+**>** Winter
+**>** Ocean
+**>** Jungle
+**>** Swamp
+**>** Dungeon
+**>** Desert
+**>** The Nether
+**>** Plenty
+**>** Desolation
+**>** The End 
+Then the cycle cotinues
 ## FAQ
 **Q.** Can I use stained glass?
 
