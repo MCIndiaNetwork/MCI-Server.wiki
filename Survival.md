@@ -63,10 +63,9 @@ all these crates require a crate key to open, which can be bought from /crates c
   
 voting links are:-
 1) [Vote 1](https://minecraft-mp.com/server/251366/vote/)   
-2) [Vote 2](https://www.planetminecraft.com/server/minecraft-india/vote/)  
+2) [Vote 2](http://topminecraftservers.org/vote/15566) 
 3) [Vote 3](https://topg.org/Minecraft/in-612744)  
 4) [Vote 4](https://minecraft-server.net/vote/SIRisCUBE/)  
-5) [Vote 5](http://topminecraftservers.org/vote/15566)  
   
 ![Voting menu](https://i.imgur.com/lpjHOIP.png)   
  
