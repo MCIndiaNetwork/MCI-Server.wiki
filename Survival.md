@@ -150,8 +150,8 @@ for more information you could ask it on [Discord](https://discord.com/channels/
 ## Slimefun addons
 there are some Slimefun addons added in the game which make you somewhat immortal and very intresting.
 The addons that are currently in the game: 
-1) [Infinity Expansion](https://github.com/Mooy1/InfinityExpansion)
-2) [TranscEndence](https://github.com/Sfiguz7/TranscEndence/wiki/Walkthrough-guide-thingy)
+1) [Fluffy Machines](https://github.com/NCBPFluffyBear/FluffyMachines)
+2) [Network](https://github.com/Sefiraat/Networks)
 3) [ExtraTools](https://github.com/Sfiguz7/ExtraTools)
 4) [ExtraGear](https://github.com/TheBusyBiscuit/ExtraGear)
 5) [EcoPower](https://github.com/TheBusyBiscuit/EcoPower) 
