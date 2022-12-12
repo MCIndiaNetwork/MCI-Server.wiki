@@ -55,7 +55,7 @@ all these crates require a crate key to open, which can be bought from /crates c
 5. **Jails** : Wondering where do the hackers and griefers go after they are caught? Well they are transferred to the Jails which is a place of hell for them.
 6. **Trade** : The safest place for you to trade with anyother player, be sure to have enough space in your inventory.
 <div align=centre>
-<img src="https://imgur.com/a/WLfEUGc">
+[Warps](https://imgur.com/a/WLfEUGc)
 </div>
 
 ## Voting
