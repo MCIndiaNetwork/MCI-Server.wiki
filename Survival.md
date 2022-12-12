@@ -54,7 +54,7 @@ all these crates require a crate key to open, which can be bought from /crates c
 5. **Jails** : Wondering where do the hackers and griefers go after they are caught? Well they are transferred to the Jails which is a place of hell for them.
 6. **Trade** : The safest place for you to trade with anyother player, be sure to have enough space in your inventory.
 <div align=centre>
-<img src= "https://i.imgur.com/WLfEUGc.png">
+<img src ="https://media.discordapp.net/attachments/1047702481137844324/1051702430020145182/JFOWpfC.png">
 </div>
 
 ## Voting
@@ -65,8 +65,8 @@ voting links are:-
 2) [Vote 2](http://topminecraftservers.org/vote/15566) 
 3) [Vote 3](https://topg.org/Minecraft/in-612744)  
 4) [Vote 4](https://minecraft-server.net/vote/SIRisCUBE/)  
-  
-![Voting menu](https://i.imgur.com/lpjHOIP.png)   
+
+<img src = "https://media.discordapp.net/attachments/1047702481137844324/1051702891817205791/image.png"> 
  
 ## Party 
 * Party is a feature with which you can join your friends and talk with them in one messaging system dedicated to your team specially
@@ -87,7 +87,7 @@ Use `/party create` to make a party and then `/party invite` to invite your all 
 ## Shop
 * this is a plugin, from where you can buy all things you want
 
-![Shop menu](https://i.imgur.com/U63bLjF.png)
+<img src = "https://media.discordapp.net/attachments/798543987136266260/1051703445574385694/image.png">
 
 ### why can't I use all the shop menu's ?
 * because some of the access to the shop menus come up with ranks as mentioned below.
@@ -127,7 +127,7 @@ Use `/party create` to make a party and then `/party invite` to invite your all 
 * you can buy things for MCI-Coins in the MCI-Market, you can buy ranks further than that of barron from `/ranks`, you can buy things from NPC's around the spawn for MCI-Coins
 * MCI-Coins then later can be changed to the MCI-Coin stacks(which look like enchanted emerald block) from `/warps bank`, MCI-Coin stacks to **LodeCoin**(which look like enchanted lodestone)
 
-![MCI coin and coin stack](https://i.imgur.com/3ME2av9.png)
+<img src = "https://media.discordapp.net/attachments/1047702481137844324/1051703904024416296/image.png">
 
 ### How to get MCI-Coins?
 * You can get MCI-Coins by 
