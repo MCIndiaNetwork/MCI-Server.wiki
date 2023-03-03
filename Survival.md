@@ -154,4 +154,6 @@ The addons that are currently in the game:
 4) [ExtraGear](https://github.com/TheBusyBiscuit/ExtraGear)
 5) [EcoPower](https://github.com/TheBusyBiscuit/EcoPower)
 6) [DynaTech](https://github.com/ProfElements/DynaTech) 
+7) [VillagerUtil](https://github.com/Apeiros-46B/VillagerUtil)
+8) [WilderNether](https://github.com/SchnTgaiSpock/Wildernether)
 > for any doubts about these addons you can ask them on [Discord](https://discord.com/channels/608276513476968458/804576594352930826)
