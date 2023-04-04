@@ -9,7 +9,7 @@
   <a href="https://discord.gg/SAMcTqhS2z">
     <img src="https://img.shields.io/discord/608276513476968458?style=for-the-badge&logo=discord&logoColor=white&labelColor=000000&color=FFFFFF">
   </a>
-  <a href="https://www.youtube.com/channel/UCTPd3-nfEhOeGrx0rlHLPPQ?sub_confirmation=1">
+  <a href="https://www.youtube.com/channel/UCTPd3-nfEhOeGrx0rlHLPPQ">
     <img src="https://img.shields.io/youtube/channel/subscribers/UCTPd3-nfEhOeGrx0rlHLPPQ?style=for-the-badge&logo=youtube&logoColor=white&labelColor=000000&color=FFFFFF">
   </a>
   <a href="https://www.reddit.com/r/MinecraftIndiaNetwork/">
