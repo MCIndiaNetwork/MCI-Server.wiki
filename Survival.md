@@ -122,18 +122,8 @@ Use `/party create` to make a party and then `/party invite` to invite your all 
 **OR**
 * you can buy a shopkeeper from [Donation website](https://mcindia.net/shop/) or you can open a staff support ticket over Discord for other payment methods.
 
-## MCI-Coins
-* MCI-Coins are the most important Currency in the server. they look like emerald and have name written on it in MCI colors
-* you can buy things for MCI-Coins in the MCI-Market, you can buy ranks further than that of barron from `/ranks`, you can buy things from NPC's around the spawn for MCI-Coins
-* MCI-Coins then later can be changed to the MCI-Coin stacks(which look like enchanted emerald block) from `/warps bank`, MCI-Coin stacks to **LodeCoin**(which look like enchanted lodestone)
-
 <img src = "https://media.discordapp.net/attachments/1047702481137844324/1051703904024416296/image.png">
 
-### How to get MCI-Coins?
-* You can get MCI-Coins by 
-1) Voting for the server.
-2) Selling things to other players.
-3) Killing Mobs from XPfarm.
 
 ## Economy 
 * Talking about currency, the ingame currency which the balance of the player can be acquired by selling stuff in `/shop`
@@ -145,7 +135,7 @@ Use `/party create` to make a party and then `/party invite` to invite your all 
 * Yep, you'll have to pay enough taxes to get a rank.
 * The tax amount will be deducted on a weekly basis.
 * Threshold Tiers: 1M=8%, 10M=12%, 25M=16%, 50M=20%, 100M=24%, 250M=28, 500M=32%,1B=36% [M=Million, B=Billion]
-* To whom are these taxes going to, you ask? Well good news if any player/team decides to start a community project to aid the player base and community in general, you may ⁠🆘┇create-a-ticket[Discord](https://discord.com/channels/608276513476968458/753650748151300197) and propose your idea and we can provide you with the funds withdrawn from the pool to make it happen.
+* To whom are these taxes going to, you ask? Well good news if any player/team decides to start a community project to aid the player base and community in general, you may [⁠🆘┇create-a-ticket](https://discord.com/channels/608276513476968458/753650748151300197) and propose your idea and we can provide you with the funds withdrawn from the pool to make it happen.
 
 ## Slimefun
 
