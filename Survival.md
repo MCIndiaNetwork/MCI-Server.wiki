@@ -140,13 +140,20 @@ Use `/party create` to make a party and then `/party invite` to invite your all 
 ### what to sell to earn money fast?
 * well every business man has his own ideas, find yours and get rich ( asking for opinions won't hurt the chat )
 
+## Taxing system
+* Its a MCI specific system, works just how taxing in real life works, just that you are rewarded for paying taxes, and you can't tax evade of course.
+* Yep, you'll have to pay enough taxes to get a rank.
+* The tax amount will be deducted on a weekly basis.
+* Threshold Tiers: 1M=8%, 10M=12%, 25M=16%, 50M=20%, 100M=24%, 250M=28, 500M=32%,1B=36% [M=Million, B=Billion]
+* To whom are these taxes going to, you ask? Well good news if any player/team decides to start a community project to aid the player base and community in general, you may ⁠🆘┇create-a-ticket[Discord](https://discord.com/channels/608276513476968458/753650748151300197) and propose your idea and we can provide you with the funds withdrawn from the pool to make it happen.
+
 ## Slimefun
 
 * This is a special plugin which adds many things into the games, which make the game even more interesting
 all the info regarding the plugin is given in [Slimefun wiki](https://github.com/Slimefun/Slimefun4/wiki)
 for more information you could ask it on [Discord](https://discord.com/channels/608276513476968458/804576594352930826)
 ## Slimefun addons
-there are some Slimefun addons added in the game which make you somewhat immortal and very intresting.
+there are some Slimefun addons added in the game which make you somewhat immortal and very interesting.
 The addons that are currently in the game: 
 1) [Fluffy Machines](https://github.com/NCBPFluffyBear/FluffyMachines)
 2) [Network](https://github.com/Sefiraat/Networks)
