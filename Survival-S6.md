@@ -53,6 +53,8 @@ You can check the spawn to find the Wardrobe section and can go inside to use it
 * To Open the Wardrobe Left click anywhere.
 * To Exit Wardrobe press shift.
 
+*Donators will have access to* `/wardrobe`
+
 <!-- ## Taxing system
 * Its a MCI specific system, works just how taxing in real life works, just that you are rewarded for paying taxes, and you can't tax evade of course.
 * Yep, you'll have to pay enough taxes to get a rank.
