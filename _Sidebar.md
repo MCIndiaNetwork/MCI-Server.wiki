@@ -1,4 +1,4 @@
-![MCI logo](https://media.discordapp.net/attachments/901843180318760970/928522594188148757/mci_wiki_logo.png)
+![MCI logo](https://cdn.discordapp.com/attachments/811604220502999072/811607632388816986/server-icon_1.png?ex=663e3182&is=663ce002&hm=3d7714ce4b26cc2b11c6858e37ef87812ed9df3a0ac1051931753973ebd8a5f7&)
 
 # Minecraft India Network 
 ### [Welcome!](https://github.com/MCIndiaNetwork/MCI-Server/wiki#welcome-to-the-mci-server-wiki)
@@ -8,21 +8,21 @@
 
 <!--- Survival --->
 # [Survival S6](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6)
-* [Economy](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#economy)
-  - [Money](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#--money)
-  - [Coin](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#--coins)
-* [RTP](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#rtp)
-* [Battle Pass](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#battle-pass)
-  - [Default](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#--default)
-  - [Premium](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#--premium)
-* [Contracts](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#contracts)
-* [Chat Games](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#chat-games)
-* [Jobs](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#jobs)
-* [Lottery](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#lottery)
-* [Wardrobe](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#wardrobe)
-* [Pets](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#pets)
-* [SlimeFun](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#slimefun)
-* [SlimeFun Addons](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#slimefun-addons)
+* [Economy](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6#economy)
+  - [Money](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6#--money)
+  - [Coin](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6#--coins)
+* [RTP](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6#rtp)
+* [Battle Pass](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6#battle-pass)
+  - [Default](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6#--default)
+  - [Premium](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6#--premium)
+* [Contracts](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6#contracts)
+* [Chat Games](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6#chat-games)
+* [Jobs](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6#jobs)
+* [Lottery](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6#lottery)
+* [Wardrobe](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6#wardrobe)
+* [Pets](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6#pets)
+* [SlimeFun](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6#slimefun)
+* [SlimeFun Addons](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6#slimefun-addons)
 
 
 
