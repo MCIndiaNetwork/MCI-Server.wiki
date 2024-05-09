@@ -7,7 +7,7 @@
 
 
 <!--- Survival --->
-# [Survival](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival)
+# [Survival S6](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival)
 * [Economy](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#economy)
   - [Money](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#--money)
   - [Coin](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival#--coins)
