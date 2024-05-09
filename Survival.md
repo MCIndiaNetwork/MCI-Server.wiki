@@ -38,7 +38,7 @@ You can choose a job of your liking and and you can earn money just by playing t
 There are around 13 types of Jobs like Miner, LumberJack, Smelter, Assasin etc. You can find the details of each Job by hovering over the job in GUI itself.
 
 ## Lottery
-* You can open the Lottery GUI by using `\lottery gui`
+* You can open the Lottery GUI by using `/lottery gui`
 * You can buy tickets by using `/lottery buy` and a ticket will be bought for $1000 money.
 * You can check lottery status by using `/lottery status`
 * Once the time ends a player will win the lottery and will get all the money(after some deduction as taxes) that got deposited before the draw.
