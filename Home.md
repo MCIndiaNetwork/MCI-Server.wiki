@@ -35,4 +35,4 @@ For more information on how to play the specific Gamemode, click the Gamemode be
 2. [OneBlock](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock)
 3. [Minigames](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Minigames) 
 
-* Credits to this Wiki:- **MeekOmni, Undercover, elli0t43 and TheGlitch2727**
+* Credits to this Wiki:- **MeekOmni, Undercover, elli0t43, TheGlitch2727 and Hyprex**
