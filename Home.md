@@ -31,7 +31,7 @@ so right now there are **3 Gamemodes** available to play
 ![Server list](https://i.imgur.com/Ic4FoP5.png)
 
 For more information on how to play the specific Gamemode, click the Gamemode below in which you want help
-1. [Survival](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival) 
+1. [Survival](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6) 
 2. [OneBlock](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock)
 3. [Minigames](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Minigames) 
 
