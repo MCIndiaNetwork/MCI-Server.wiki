@@ -9,7 +9,7 @@ Once you get in server, you need to do /register <password> <password>, well if 
 
 ## How to play?
 so right now there are **3 Gamemodes** available to play 
-1. [Survival](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival) ( Mainly RPG based but with a sweet sprinkle of [Slimefun](https://github.com/Slimefun/Slimefun4/wiki) )
+1. [Survival S6](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Survival-S6) ( Mainly RPG based but with a sweet sprinkle of [Slimefun](https://github.com/Slimefun/Slimefun4/wiki) )
 2. [OneBlock](https://github.com/MCIndiaNetwork/MCI-Server/wiki/OneBlock)
 3. [Minigames](https://github.com/MCIndiaNetwork/MCI-Server/wiki/Minigames) consisting various games like
 
