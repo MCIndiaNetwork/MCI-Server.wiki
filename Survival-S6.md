@@ -29,7 +29,7 @@ As we are moving to a RPG based gameplay, you have to talk to an NPC "**Spikey**
  * This is a paid version of the default type, you can check for more details [here](https://mcindia.net/product/server-supporter-battlepass/).
 
 ## Contracts
-Contracts is a plugin that enables players to create and use working contracts safely for certain missions. It relies on a contracting marketplace, a reputation system, a middleman system to handle disputes, and some contracts that are automatically verified like hiring a hit-man, paying recurrent salaries to a player, lending contracts, and more. You can use `/contarct` to open the Contarcts GUI.
+Contracts is a plugin that enables players to create and use working contracts safely for certain missions. It relies on a contracting marketplace, a reputation system, a middleman system to handle disputes, and some contracts that are automatically verified like hiring a hit-man, paying recurrent salaries to a player, lending contracts, and more. You can use `/contract` to open the Contarcts GUI.
 
 Its has a lot of functions and aspects for how to use it. So its recommended to check its official [wiki](https://gitlab.com/phoenix-dvpmt/contracts/-/wikis/Home) or check a [Youtube tutorial](https://youtu.be/0-Mle0ekkzk?si=AnYuryckacFBRVPm).
 
